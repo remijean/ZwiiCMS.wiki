@@ -1,1 +1,1 @@
-Welcome to the ZwiiCMS wiki!
+Bienvenue sur le wiki de ZwiiCMS !
