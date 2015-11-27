@@ -1,0 +1,1 @@
+Téléchargez puis décompressez l’archive sur votre serveur et c’est tout !
