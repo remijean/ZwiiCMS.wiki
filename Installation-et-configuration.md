@@ -1,5 +1,5 @@
 ## Configuration recommandée
-* PHP 4.5
+* PHP 5.4
 * Mode_rewrite de Apache activé
 
 ## Installation
