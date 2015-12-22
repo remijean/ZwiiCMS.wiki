@@ -7,6 +7,7 @@ Téléchargez puis décompressez l’archive sur votre serveur et c’est tout !
 
 ## Configuration
 Après l'installation il est important de configurer votre site, pour ce faire cliquez sur le lien "Administration" en bas de page.
+
 Voici une liste non exhaustive des configurations à effectuer :
 
 * Changer le mot de passe administrateur
