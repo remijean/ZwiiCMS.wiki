@@ -8,7 +8,7 @@ Téléchargez puis décompressez l’archive sur votre serveur et c’est tout !
 ## Configuration
 Après l'installation il est important de bien configurer votre site, pour ce faire cliquez sur le lien "Administration" en bas de page. Voici une liste non exhaustive des configurations à effectuer :
 
-* Changer le mot de passe administrateur
-* Modifier le titre et la description de votre site
-* Personnaliser l'apparence de votre site
-* Activer la réécriture d'URL si votre serveur le permet
+* Changer le mot de passe administrateur,
+* Modifier le titre et la description de votre site,
+* Personnaliser l'apparence de votre site,
+* Activer la réécriture d'URL si votre serveur le permet...
