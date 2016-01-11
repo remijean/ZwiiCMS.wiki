@@ -1,8 +1,11 @@
 ### Padawan
-1. [Installation et configuration](https://github.com/remijean/ZwiiCMS/wiki/Installation-et-configuration)
-2. [Personnaliser l'apparence](https://github.com/remijean/ZwiiCMS/wiki/Personnaliser-l'apparence)
-3. [Effectuer une mise à jour](https://github.com/remijean/ZwiiCMS/wiki/Effectuer-une-mise-%C3%A0-jour)
+* [Installation et configuration](https://github.com/remijean/ZwiiCMS/wiki/Installation-et-configuration)
+* [Personnaliser l'apparence](https://github.com/remijean/ZwiiCMS/wiki/Personnaliser-l'apparence)
+* [Effectuer une mise à jour](https://github.com/remijean/ZwiiCMS/wiki/Effectuer-une-mise-%C3%A0-jour)
 
-### Geek
-1. [Structure du cœur](https://github.com/remijean/ZwiiCMS/wiki/Structure-du-c%C5%93ur)
-2. [Structure des modules](https://github.com/remijean/ZwiiCMS/wiki/Structure-des-modules)
+### Jedi
+* [Installer ZwiiCMS chez Free.fr](https://github.com/remijean/ZwiiCMS/wiki/Installer-ZwiiCMS-chez-Free.fr)
+
+### Sith
+* [Structure du cœur](https://github.com/remijean/ZwiiCMS/wiki/Structure-du-c%C5%93ur)
+* [Structure des modules](https://github.com/remijean/ZwiiCMS/wiki/Structure-des-modules)
