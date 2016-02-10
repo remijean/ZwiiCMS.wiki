@@ -2,7 +2,7 @@ Le cache de ZwiiCMS permet d'enregistrer au format HTML les pages publiques du s
 
 ### Quand les pages sont enregistrées ?
 
-L'enregistrement a lieu lors le premier visiteur arrive sur une page
+L'enregistrement a lieu lorsque de la première visite d'une page.
 
 ### Faut-il supprimer le cache lors je modifie une page ?
 
