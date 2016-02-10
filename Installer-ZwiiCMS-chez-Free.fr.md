@@ -7,7 +7,7 @@ PHP56 1
 </ifDefine>
 ```
 
-Vous devez également créer un dossier "sessions" à la racine de votre site si un message le message d'erreur suivant apparaît au dessus de votre site :
+Vous devez également créer un dossier "sessions" à la racine de votre site si le message d'erreur suivant apparaît au dessus de votre site :
 
 ```
 Warning: session_start()...
