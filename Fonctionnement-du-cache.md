@@ -1,4 +1,4 @@
-Le cache de ZwiiCMS permet d'enregistrer au format HTML les pages publiques du site afin d'éviter de réexécuter le traitement des pages à chaque nouvelle visite. Il faut également prendre en compte que le cache ne se génère pas lorsque vous êtes connecté au site, afin de ne pas sauvegarder l'interface d'administration comme page de cache.
+Le cache de ZwiiCMS permet d'enregistrer au format HTML les pages publiques du site afin d'éviter de réexécuter le traitement des pages à chaque nouvelle visite. Le cache se génère seulement si le visiteur n'est pas connecté au site afin d'éviter d'enregistrer l'interface d'administration dans le cache.
 
 ### Quand les pages sont enregistrées ?
 
