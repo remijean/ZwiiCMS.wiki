@@ -6,7 +6,7 @@ L'enregistrement a lieu lorsque de la première visite d'une page.
 
 ### Faut-il supprimer le cache lors je modifie une page ?
 
-Non au moment d'enregistrer une page le ZwiiCMS détecte les changements dans la page et supprime le fichier cache de la page modifiée, il sera alors régénéré lors de la prochaine visite.
+Non au moment d'enregistrer une page ZwiiCMS détecte les changements dans la page et supprime le fichier cache de la page modifiée, il sera alors régénéré lors de la prochaine visite.
 
 ### Faut-il supprimer le cache si je change le thème ou une autre configuration de mon site ?
 
