@@ -7,4 +7,4 @@ Pour effectuer une mise à jour de ZwiiCMS vous devez suivre dans l’ordre les 
 
 Fini, maintenant vous pouvez vous rendre sur votre site, il est également préférable de supprimer le cache de votre site depuis l'interface de configuration.
 
-**Attention, certaines mises à jour peuvent engendrer des problèmes de compatibilité, si c'est le cas la cause et la solution sont spécifiées dans le fichier CHANGES.md.**
+**Attention, certaines mises à jour peuvent engendrer des problèmes de compatibilité. Si c'est le cas, la cause et la solution sont spécifiées dans le fichier CHANGES.md.**
