@@ -4,7 +4,7 @@ Le cache de ZwiiCMS permet d'enregistrer au format HTML les pages publiques du s
 
 L'enregistrement a lieu lorsque de la première visite d'une page.
 
-### Faut-il supprimer le cache lors je modifie une page ?
+### Faut-il supprimer le cache lorsque je modifie une page ?
 
 Non au moment d'enregistrer une page ZwiiCMS détecte les changements effectués et supprime le fichier cache de la page, il sera alors régénéré lors de la prochaine visite.
 
