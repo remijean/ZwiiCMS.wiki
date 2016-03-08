@@ -5,8 +5,8 @@
 
 ### Jedi
 * [Installer ZwiiCMS chez Free.fr](https://github.com/remijean/ZwiiCMS/wiki/Installer-ZwiiCMS-chez-Free.fr)
-* [Fonctionnement du cache](https://github.com/remijean/ZwiiCMS/wiki/Fonctionnement-du-cache)
 
 ### Sith
 * [Structure du cœur](https://github.com/remijean/ZwiiCMS/wiki/Structure-du-c%C5%93ur)
 * [Structure des modules](https://github.com/remijean/ZwiiCMS/wiki/Structure-des-modules)
+* [Fonctionnement du cache](https://github.com/remijean/ZwiiCMS/wiki/Fonctionnement-du-cache)
