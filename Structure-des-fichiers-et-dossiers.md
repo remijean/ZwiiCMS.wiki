@@ -1,5 +1,3 @@
-# Liste des fichiers et dossiers
-
 ```
 core/
     cache/        Dossier contenant les fichiers du cache
