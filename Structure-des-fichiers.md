@@ -1,4 +1,4 @@
-ZwiiCMS est minimaliste est contient peu de fichiers, voici la liste complète des fichiers et dossiers du CMS :
+ZwiiCMS est minimaliste dans sa structure, il contient donc peu de fichiers... Voici la liste complète des fichiers et dossiers du CMS :
 
 ```
 core/
