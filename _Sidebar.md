@@ -1,5 +1,4 @@
 ### Les bases
-* [Accueil](https://github.com/remijean/ZwiiCMS/wiki)
 * [Installation et configuration](https://github.com/remijean/ZwiiCMS/wiki/Installation-et-configuration)
 * [Personnaliser l'apparence](https://github.com/remijean/ZwiiCMS/wiki/Personnaliser-l'apparence)
 * [Effectuer une mise à jour](https://github.com/remijean/ZwiiCMS/wiki/Effectuer-une-mise-%C3%A0-jour)
