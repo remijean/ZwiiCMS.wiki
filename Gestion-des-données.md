@@ -18,15 +18,15 @@ Cette méthode permet d'accéder aux données contenues dans la propriété $dat
 
 **Exemples**
 
-Récupérer toutes les pages du site : 
+* Récupérer toutes les pages du site : 
 
 `$this->getData('pages');`
 
-Récupérer les données d'une page : 
+* Récupérer les données d'une page : 
 
 `$this->getData(['pages', 'id de la page']);`
 
-Récupérer le titre d'une page :
+* Récupérer le titre d'une page :
 
 `$this->getData(['pages', 'id de la page', 'title']);`
 
@@ -42,7 +42,7 @@ Cette méthode permet d'insérer des données dans propriété $data.
 
 **Exemples**
 
-Insérer une nouvelle page : 
+* Insérer une nouvelle page : 
 
 ```
 $this->setData([
@@ -59,7 +59,7 @@ $this->setData([
 ]);
 ```
 
-Insérer des données dans un module (avec un module fictif) : 
+* Insérer des données dans un module fictif : 
 
 ```
 $this->setData([
@@ -81,15 +81,15 @@ Cette méthode permet de supprimer des données de la propriété $data.
 
 **Exemples**
 
-Supprimer une page : 
+* Supprimer une page : 
 
 `$this->removeData(['pages', 'id de la page']);`
 
-Supprimer les données d'un module rattaché à une page :
+* Supprimer les données d'un module rattaché à une page :
 
 `$this->removeData('id de la page');`
 
-Supprimer la donnée firstData d'un module fictif rattaché à une page : 
+* Supprimer la donnée firstData d'un module fictif rattaché à une page : 
 
 `$this->removeData(['idDeLaPage', 'firstData']);`
 
