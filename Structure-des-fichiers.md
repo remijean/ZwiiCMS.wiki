@@ -10,8 +10,8 @@
     * **data.json** : Fichier contenant les données de votre site au format JSON
     * **layout.html** : Fichier contenant la structure HTML
     * **theme.css** : Fichier contenant le CSS du cœur
-* **modules/** : Dossier contenant les modules (vous pouvez supprimer librement un module que vous n'utilisez pas)
-* **.gitignore** : Fichier contenant la liste des éléments à ignorer lors de l'utilisation de GitHub (vous pouvez le supprimer)
+* **modules/** : Dossier contenant les modules
+* **.gitignore** : Fichier contenant la liste des éléments à ignore sur GitHub (vous pouvez le supprimer)
 * **.htaccess** : Fichier contenant les règles Apache (renommé .simple si vous activez l'URL Rewriting)
 * **.rewriting** : Fichier contenant les règles Apache pour l'URL Rewriting (renommé .htaccess si vous activez l'URL Rewriting)
 * **CHANGES.md** : Fichier contenant les changements effectués lors des mise à jours
