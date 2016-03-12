@@ -12,8 +12,8 @@
     * **theme.css** : Fichier contenant le CSS du cœur
 * **modules/** : Dossier contenant les modules
 * **.gitignore** : Fichier contenant les éléments à ignorer sur GitHub (vous pouvez le supprimer)
-* **.htaccess** : Fichier contenant les règles Apache (renommé .simple avec l'URL Rewriting)
-* **.rewriting** : Fichier contenant les règles Apache pour l'URL Rewriting (renommé .htaccess avec l'URL Rewriting)
+* **.htaccess** : Fichier contenant des règles Apache (renommé .simple avec l'URL Rewriting)
+* **.rewriting** : Fichier contenant des règles Apache (renommé .htaccess avec l'URL Rewriting)
 * **CHANGES.md** : Fichier contenant les changements effectués lors des mise à jours
 * **index.php** : Fichier d'initialisation de ZwiiCMS
 * **LICENSE** : Fichier contenant la licence
