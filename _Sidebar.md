@@ -10,7 +10,7 @@
 ### Propriétés et méthodes
 * [Gestion des données](https://github.com/remijean/ZwiiCMS/wiki/Gestion-des-donn%C3%A9es)
 * Gestion des notifications
-* Les données en $_POST
+* Les données en POST
 * Les helpers
 * Le template
 
