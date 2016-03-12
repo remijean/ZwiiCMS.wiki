@@ -6,7 +6,7 @@
 ### Structure et fonctionnement
 * [Structure des fichiers](https://github.com/remijean/ZwiiCMS/wiki/Structure-des-fichiers)
 * [Structure des données](https://github.com/remijean/ZwiiCMS/wiki/Structure-des-donn%C3%A9es)
-* [Fonctionnement du cache](https://github.com/remijean/ZwiiCMS/wiki/Fonctionnement-du-cache)
+* [Structure des modules](#)
 
 ### Propriétés et méthodes
 * [Gestion des données](https://github.com/remijean/ZwiiCMS/wiki/Gestion-des-donn%C3%A9es)
@@ -16,10 +16,12 @@
 * Le template
 
 ### Modules
-* Créer un module
 * Le gestionnaire de news
 * Le générateur de formulaires
 * Le module de redirection
+
+### Divers
+* [Fonctionnement du cache](https://github.com/remijean/ZwiiCMS/wiki/Fonctionnement-du-cache)
 
 ### Astuces
 * [Installer ZwiiCMS chez Free.fr](https://github.com/remijean/ZwiiCMS/wiki/Installer-ZwiiCMS-chez-Free.fr)
