@@ -3,10 +3,10 @@
 * [Personnaliser l'apparence](https://github.com/remijean/ZwiiCMS/wiki/Personnaliser-l'apparence)
 * [Effectuer une mise à jour](https://github.com/remijean/ZwiiCMS/wiki/Effectuer-une-mise-%C3%A0-jour)
 
-### Structure et fonctionnement
+### Structure
 * [Structure des fichiers](https://github.com/remijean/ZwiiCMS/wiki/Structure-des-fichiers)
 * [Structure des données](https://github.com/remijean/ZwiiCMS/wiki/Structure-des-donn%C3%A9es)
-* [Structure des modules](#)
+* Structure des modules
 
 ### Propriétés et méthodes
 * [Gestion des données](https://github.com/remijean/ZwiiCMS/wiki/Gestion-des-donn%C3%A9es)
