@@ -6,7 +6,7 @@ _Pour plus d'informations sur la structure des données de ZwiiCMS je vous invit
 
 ### getData($keys = null)
 
-Permet d'accéder aux données de votre site.
+Cette méthode permet d'accéder aux données de votre site.
 
 **Arguments**
 
@@ -30,7 +30,7 @@ _Si vous regardez bien dans le premier exemple j'utilise un string comme argumen
 
 ### setData($keys)
 
-Permet d'enregistrer des données dans votre site.
+Cette méthode permet d'enregistrer des données dans votre site.
 
 **Arguments**
 
