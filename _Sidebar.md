@@ -7,7 +7,7 @@
 * [Installer ZwiiCMS chez Free.fr](https://github.com/remijean/ZwiiCMS/wiki/Installer-ZwiiCMS-chez-Free.fr)
 
 ### Sith
-* [Structure des fichiers](https://github.com/remijean/ZwiiCMS/wiki/Structure-des-fichiers-et-dossiers)
+* [Structure des fichiers](https://github.com/remijean/ZwiiCMS/wiki/Structure-des-fichiers)
 * [Structure du cœur](https://github.com/remijean/ZwiiCMS/wiki/Structure-du-c%C5%93ur)
 * [Structure des modules](https://github.com/remijean/ZwiiCMS/wiki/Structure-des-modules)
 * [Fonctionnement du cache](https://github.com/remijean/ZwiiCMS/wiki/Fonctionnement-du-cache)
