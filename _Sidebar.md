@@ -8,9 +8,9 @@
 * [Structure des données](https://github.com/remijean/ZwiiCMS/wiki/Structure-des-donn%C3%A9es)
 
 ### Les propriétés et méthodes
-* [Gestion des données](https://github.com/remijean/ZwiiCMS/wiki/Structure-du-c%C5%93ur)
+* [Gestion des données](https://github.com/remijean/ZwiiCMS/wiki/Gestion-des-donn%C3%A9es)
 * Gestion des notifications
-* Récupération de la méthode POST
+* Les données en $_POST
 * Les helpers
 * Le template
 
