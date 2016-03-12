@@ -1,5 +1,8 @@
-Les données de ZwiiCMS sont contenues sous forme de tableau multidimensionnel dans le fichier core/data.json. Voici la structure de base du fichier de données :
+Les données de ZwiiCMS sont contenues sous forme de tableau multidimensionnel dans le fichier core/data.json.
 
+Le tableau contient 3 clés principales "config", "theme" et "pages", de plus chaque page contenant un module génère une clé principale portant l'id de la page et contenant les données du module.
+
+### Clé "config" : contient la configuration du site
 ```
 config
     title                   Titre du site
@@ -8,7 +11,10 @@ config
     index                   Id de la page d'accueil du site
     language                Langue du site
     analytics               Code Google Analytics
+```
 
+### Clé "theme" : contient la configuration du thème
+```
 theme
     backgroundCOlor         Couleur de fond du site
     elementColor            Couleur des éléments du site (titres, boutons, etc.)
@@ -25,22 +31,26 @@ theme
     siteRadius              Ajoute un arrondi aux bords du site
     siteShadow              Ajoute une ombre autour du site
     siteWidth               Largeur du site
+```
 
-Pour les pages je vais présenter la structure d'une page, elle est répétée pour chaque page
+### Clé "pages" : Contient les pages du site
+Pour les pages je vais présenter la structure d'une page fictive, cette structure se répète pour chaque page.
+```
 pages
     [id de la page]
-        title               Titre de la page
-        description         Description de la page
-        Position            Position de la page dans le menu
-        blank               Ouvre ou non la page dans un nouvel onglet
-        module              Id du module rattaché à la page
-        content             Contenu de la page
+        title               Titre de la page fictive
+        description         Description de la page fictive
+        Position            Position de la page fictive dans le menu
+        blank               Ouvre ou non la page fictive dans un nouvel onglet
+        module              Id du module rattaché à la page fictive
+        content             Contenu de la page fictive
+```
 
-Les pages rattachées à un module disposent d'une clé portant leur id et contenant les données du module
-La structure des données de chaque module est indiquée dans la page du wiki desdits modules.
+### Clés des pages
+Les pages rattachées à un module disposent d'une clé portant leur id et contenant les données du module. La structure des données de chaque module est indiquée dans la page du wiki desdits modules.
 
 Exemple d'une page avec un module fictif :
-
+```
 [id de la page]
     firstData              Première donnée du module fictif
     secondData             Seconde donnée du module fictif
