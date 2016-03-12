@@ -1,6 +1,6 @@
-En deux mots le cœur de ZwiiCMS permet de gérer le traitement et l'affichage des données, de l'administration, des modules et du thème.
+## Les propriétés
 
-## 1. Les méthodes importantes de la classe core
+## Les méthodes
 
 ### getData($keys = null)
 
