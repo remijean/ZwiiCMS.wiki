@@ -1,4 +1,4 @@
-Les données de ZwiiCMS sont contenues sous forme d'un tableau multidimensionnel dans le fichier core/data.json. Voici la structure de base du fichier de données : 
+Les données de ZwiiCMS sont contenues sous forme de tableau multidimensionnel dans le fichier core/data.json. Voici la structure de base du fichier de données :
 
 ```
 config
@@ -37,5 +37,11 @@ pages
         content             Contenu de la page
 
 Les pages rattachées à un module disposent d'une clé portant leur id et contenant les données du module
-     
+La structure des données de chaque module est indiquée dans la page du wiki desdits modules.
+
+Exemple d'une page avec un module fictif :
+
+[id de la page]
+    firstData              Première donnée du module fictif
+    secondData             Seconde donnée du module fictif
 ```
