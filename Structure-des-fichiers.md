@@ -1,5 +1,3 @@
-## Les dossiers
-
 * **core/** : Dossier contenant le cœur de ZwiiCMS
     * **cache/** : Dossier contenant les fichiers de cache
     * **langs/** : Dossier contenant les fichiers de langue du cœur seulement et non des modules
@@ -13,9 +11,6 @@
     * **layout.html** : Fichier contenant la structure HTML
     * **theme.css** : Fichier contenant le CSS du cœur
 * **modules/** : Dossier contenant les modules (vous pouvez supprimer librement un module que vous n'utilisez pas)
-
-## Les fichiers
-
 * **.gitignore** : Fichier contenant la liste des éléments à ignorer lors de l'utilisation de GitHub (vous pouvez le supprimer)
 * **.htaccess** : Fichier contenant les règles Apache (renommé .simple si vous activez l'URL Rewriting)
 * **.rewriting** : Fichier contenant les règles Apache pour l'URL Rewriting (renommé .htaccess si vous activez l'URL Rewriting)
