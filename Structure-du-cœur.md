@@ -6,7 +6,7 @@ En deux mots le cœur de ZwiiCMS permet de gérer le traitement et l'affichage d
 
 Permet d'accéder aux données de votre site.
 
-Pour plus d'informations sur la structure des données de ZwiiCMS je vous invite à lire la partie "_[Structure des données](https://github.com/remijean/ZwiiCMS/wiki/Structure-des-donn%C3%A9es)_".
+_Pour plus d'informations sur la structure des données de ZwiiCMS je vous invite à lire la partie "[Structure des données](https://github.com/remijean/ZwiiCMS/wiki/Structure-des-donn%C3%A9es)"._
 
 **Arguments**
 
