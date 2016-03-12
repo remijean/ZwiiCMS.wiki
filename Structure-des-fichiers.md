@@ -1,5 +1,3 @@
-ZwiiCMS est minimaliste dans sa structure, il contient donc peu de fichiers... Voici la liste complète des fichiers et dossiers du CMS :
-
 ```
 core/             Dossier contenant le cœur de ZwiiCMS
     cache/        Dossier contenant les fichiers de cache
