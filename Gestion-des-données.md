@@ -1,3 +1,5 @@
+_Pour plus d'informations sur la structure des données de ZwiiCMS je vous invite à lire la partie "[Structure des données](https://github.com/remijean/ZwiiCMS/wiki/Structure-des-donn%C3%A9es)"._
+
 ## Les propriétés
 
 ## Les méthodes
@@ -5,8 +7,6 @@
 ### getData($keys = null)
 
 Permet d'accéder aux données de votre site.
-
-_Pour plus d'informations sur la structure des données de ZwiiCMS je vous invite à lire la partie "[Structure des données](https://github.com/remijean/ZwiiCMS/wiki/Structure-des-donn%C3%A9es)"._
 
 **Arguments**
 
@@ -31,8 +31,6 @@ _Si vous regardez bien dans le premier exemple j'utilise un string comme argumen
 ### setData($keys)
 
 Permet d'enregistrer des données dans votre site.
-
-_Pour plus d'informations sur la structure des données de ZwiiCMS je vous invite à lire la partie "[Structure des données](https://github.com/remijean/ZwiiCMS/wiki/Structure-des-donn%C3%A9es)"._
 
 **Arguments**
 
