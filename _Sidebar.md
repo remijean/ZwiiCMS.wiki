@@ -22,6 +22,4 @@
 
 ### Divers
 * [Fonctionnement du cache](https://github.com/remijean/ZwiiCMS/wiki/Fonctionnement-du-cache)
-
-### Astuces
 * [Installer ZwiiCMS chez Free.fr](https://github.com/remijean/ZwiiCMS/wiki/Installer-ZwiiCMS-chez-Free.fr)
