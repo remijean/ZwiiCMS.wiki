@@ -109,8 +109,8 @@ $this->setData([
 
 Cette méthode permet d'enregistrer le contenu de la propriété $data dans le fichier core/data.json.
 
+_Pour plus d'informations sur le fonctionnement du cache je vous invite à lire la partie "[Fonctionnement du cache](https://github.com/remijean/ZwiiCMS/wiki/Fonctionnement-du-cache)"._
+
 **Argument**
 
 > **$removeAllCache** _[bool]_ : Supprime l'ensemble des fichiers cache, sinon supprime juste les fichiers cache en rapport avec la page courante
-
-_Pour plus d'informations sur le fonctionnement du cache je vous invite à lire la partie "[Fonctionnement du cache](https://github.com/remijean/ZwiiCMS/wiki/Fonctionnement-du-cache)"._
