@@ -14,7 +14,7 @@ Cette méthode permet d'accéder aux données contenues dans la propriété $dat
 
 **Argument**
 
-> **$keys** _[string ou array]_ : une clé ou un liste de clés afin de naviguer dans la propriété $data et d'y récupérer des données, si l'argument ne contient aucune clé, la méthode retourne l'ensemble des données.
+* **$keys** _[string ou array]_ : une clé ou un liste de clés afin de naviguer dans la propriété $data et d'y récupérer des données, si l'argument ne contient aucune clé, la méthode retourne l'ensemble des données.
 
 **Exemples**
 
@@ -38,7 +38,7 @@ Cette méthode permet d'insérer des données dans propriété $data.
 
 **Argument**
 
-> **$keys** _[array]_ : liste de clés et valeurs à ajouter à la propriété $data.
+* **$keys** _[array]_ : liste de clés et valeurs à ajouter à la propriété $data.
 
 **Exemples**
 
@@ -77,7 +77,7 @@ Cette méthode permet de supprimer des données de la propriété $data.
 
 **Argument**
 
-> **$keys** _[string ou array]_ : une clé ou un liste de clés afin de naviguer dans la propriété $data et d'y supprimer des données.
+* **$keys** _[string ou array]_ : une clé ou un liste de clés afin de naviguer dans la propriété $data et d'y supprimer des données.
 
 **Exemples**
 
