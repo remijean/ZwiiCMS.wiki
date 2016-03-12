@@ -6,7 +6,7 @@
     * **vendor/** : Dossier contenant les librairies externes
     * **core.js** : Fichier contenant le JavaScript du cœur
     * **core.php** : Fichier contenant le PHP du cœur
-    * **custom.css** : Fichier contenant des classes CSS vierges (à éditer pour une personnalisation avancée du thème)
+    * **custom.css** : Fichier contenant le CSS pour la personnalisation avancée
     * **data.json** : Fichier contenant les données de votre site au format JSON
     * **layout.html** : Fichier contenant la structure HTML
     * **theme.css** : Fichier contenant le CSS du cœur
