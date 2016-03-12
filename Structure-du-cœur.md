@@ -4,7 +4,7 @@ En deux mots le cœur de ZwiiCMS permet de gérer le traitement et l'affichage d
 
 ### getData($key = null)
 
-Permet d'accéder aux données du tableau de données.
+Permet d'accéder aux données de votre site.
 
 Pour plus d'informations sur la structure des données de ZwiiCMS je vous invite à lire la partie "_[Structure des données](https://github.com/remijean/ZwiiCMS/wiki/Structure-des-donn%C3%A9es)_".
 
