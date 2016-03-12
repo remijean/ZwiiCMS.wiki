@@ -2,7 +2,14 @@ Les données de ZwiiCMS sont contenues sous forme de tableau multidimensionnel d
 
 Le tableau contient 3 clés principales "config", "theme" et "pages", de plus chaque page contenant un module génère une clé principale portant l'id de la page et contenant les données du module.
 
-### Clé "config" : contient la configuration du site
+```
+config                                
+theme
+pages
+[ids des pages contenants un module]
+```
+
+### Clé "config"
 ```
 config
     title                   Titre du site
@@ -13,7 +20,7 @@ config
     analytics               Code Google Analytics
 ```
 
-### Clé "theme" : contient la configuration du thème
+### Clé "theme"
 ```
 theme
     backgroundCOlor         Couleur de fond du site
@@ -33,7 +40,7 @@ theme
     siteWidth               Largeur du site
 ```
 
-### Clé "pages" : Contient les pages du site
+### Clé "pages"
 Pour les pages je vais présenter la structure d'une page fictive, cette structure se répète pour chaque page.
 ```
 pages
@@ -46,8 +53,8 @@ pages
         content             Contenu de la page fictive
 ```
 
-### Clés des pages
-Les pages rattachées à un module disposent d'une clé portant leur id et contenant les données du module. La structure des données de chaque module est indiquée dans la page du wiki desdits modules.
+### Clés des pages contenants un module
+Les pages rattachées à un module disposent d'une clé portant leur id et contenant les données du module. La structure des données de chaque module est indiquée dans les pages wiki desdits modules.
 
 Exemple d'une page avec un module fictif :
 ```
