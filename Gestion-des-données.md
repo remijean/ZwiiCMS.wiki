@@ -30,7 +30,7 @@ Cette méthode permet d'accéder aux données contenues dans la propriété $dat
 
 `$this->getData(['pages', 'id de la page', 'title']);`
 
-_Attention de bien utiliser un array si vous avez plusieurs clés, si vous comparez le premier et deuxième exemple vous verrez que le second utilise un array avec les "[]"._
+_Attention de bien utiliser un array si vous avez plusieurs clés, si vous comparez le premier et deuxième exemple vous verrez que le second utilise un array grâce aux "[]"._
 
 ### setData($keys)
 
@@ -93,7 +93,7 @@ Cette méthode permet de supprimer des données de la propriété $data.
 
 `$this->removeData(['idDeLaPage', 'firstData']);`
 
-_Attention de bien utiliser un array si vous avez plusieurs clés, si vous comparez le premier et deuxième exemple vous verrez que le premier utilise un array avec les "[]"._
+_Attention de bien utiliser un array si vous avez plusieurs clés, si vous comparez le premier et deuxième exemple vous verrez que le premier utilise un array grâce aux "[]"._
 
 ```
 $this->setData([
