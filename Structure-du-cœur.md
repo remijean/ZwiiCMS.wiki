@@ -10,9 +10,7 @@ _Pour plus d'informations sur la structure des données de ZwiiCMS je vous invit
 
 **Arguments**
 
-> $key
-> Type : string pour accéder à un groupe de données ou array pour entrer plus profondément dans un groupe de donnée
-> 
+* $key (string ou array) : permet de naviguer dans le tableau de données de votre site
 
 **Exemples**
 
@@ -28,6 +26,6 @@ Pour récupérer le titre d'une page :
 
 `$this->getData(['pages', 'id de ma page', 'title']);`
 
-_Si vous regardez bien dans le premier exemple j'utilise un string comme argument et dans les deux autres afin de naviguer dans mon tableau de données j'utilise un array (grâce à l'utilisation des [])_
+_Si vous regardez bien dans le premier exemple j'utilise un string comme argument puis un array dans les deux autres afin de naviguer dans mon tableau de données (grâce à l'utilisation des [])_
 
 En cours...
