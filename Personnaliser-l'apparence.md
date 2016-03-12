@@ -8,4 +8,4 @@ Ce fichier contient l'ensemble des classes nécessaires à la personnalisation d
 
 **Attention, il est possible que certaines propriétés ne fonctionne pas, par exemple un background-color qui ne donne aucun résultat, pour palier à ce problème vous devez simple ajouter la règle !important à votre propriété. Exemple : `background-color: #000 !important;`**
 
-Vous pouvez également modifier le fichier core/layout.html pour ajouter vos propres balises HTML.
+Ce n'est pas recommandé pour le bon fonctionnement de ZwiiCMS mais vous pouvez également modifier le fichier core/layout.html pour ajouter vos propres balises HTML.
