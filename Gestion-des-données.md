@@ -8,37 +8,37 @@ _Pour plus d'informations sur la structure des données de ZwiiCMS je vous invit
 
 Cette méthode permet d'accéder aux données de votre site.
 
-**Arguments**
+**Argument**
 
-* **$keys** (string ou array) : permet de naviguer dans le tableau de données de votre site afin d'accéder à des données, si l'argument ne contient aucune valeur, la méthode retourne l'ensemble des données du site.
+> **$keys** _[string ou array]_ : une clé ou un liste de clés afin de naviguer dans le tableau de données de votre site, si l'argument ne contient aucune clé, la méthode retourne l'ensemble des données du site.
 
 **Exemples**
 
-Pour récupérer toutes les pages du site : 
+Récupérer toutes les pages du site : 
 
 `$this->getData('pages');`
 
-Pour récupérer les données d'une page : 
+Récupérer les données d'une page : 
 
 `$this->getData(['pages', 'id de la page']);`
 
-Pour récupérer le titre d'une page :
+Récupérer le titre d'une page :
 
 `$this->getData(['pages', 'id de la page', 'title']);`
 
-_Si vous regardez bien dans le premier exemple j'utilise un string comme argument puis un array dans les deux autres afin de naviguer dans mon tableau de données (grâce à l'utilisation des [])_
+_Si vous regardez bien dans le premier exemple j'utilise un string comme argument puis un array dans les deux autres afin de naviguer dans mon tableau de données (grâce à l'utilisation des [])_.
 
 ### setData($keys)
 
 Cette méthode permet d'enregistrer des données dans votre site.
 
-**Arguments**
+**Argument**
 
-* **$keys** (array) : permet de naviguer dans le tableau de données de votre site afin d'ajouter des données
+> **$keys** _[array]_ : liste de clé et valeurs à ajouter aux données de votre site.
 
 **Exemples**
 
-Pour enregistrer une page : 
+Enregistrer une page : 
 
 ```
 $this->setData([
@@ -55,7 +55,7 @@ $this->setData([
 ]);
 ```
 
-Pour enregistrer des données dans un module (avec un module fictif) : 
+Enregistrer des données dans un module (avec un module fictif) : 
 
 ```
 $this->setData([
