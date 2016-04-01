@@ -20,6 +20,8 @@
 * Le générateur de formulaires
 * Le module de redirection
 
+### FAQ
+* [Installer ZwiiCMS chez Free.fr](https://github.com/remijean/ZwiiCMS/wiki/Installer-ZwiiCMS-chez-Free.fr)
+
 ### Divers
 * [Fonctionnement du cache](https://github.com/remijean/ZwiiCMS/wiki/Fonctionnement-du-cache)
-* [Installer ZwiiCMS chez Free.fr](https://github.com/remijean/ZwiiCMS/wiki/Installer-ZwiiCMS-chez-Free.fr)
