@@ -62,12 +62,19 @@ Pour les pages je vais présenter la structure d'une page fictive, cette structu
 ```
 pages
     [id de la page]
-        title               Titre de la page fictive
-        description         Description de la page fictive
-        Position            Position de la page fictive dans le menu
-        blank               Ouvre ou non la page fictive dans un nouvel onglet
-        module              Id du module rattaché à la page fictive
-        content             Contenu de la page fictive
+        blank               (bool)      Ouvre ou non la page fictive dans un nouvel onglet
+        content             (string)    Contenu de la page fictive
+        description         (string)    Méta description de la page fictive
+        hideTitle           (bool)      Affiche ou non le titre de la page fictive
+        metaTitle           (string)    Méta description de la page fictive
+        module              (string)    Id du module rattaché à la page fictive
+        modulePosition      (string)    Position du module dans la page fictive
+        parent              (string)    Id de la page parente de la page fictive
+        position            (int)       Position de la page fictive dans le menu
+        title               (string)    Titre de la page fictive
+
+
+
 ```
 
 ### Clés des pages contenants un module
@@ -76,6 +83,6 @@ Les pages rattachées à un module disposent d'une clé portant leur id et conte
 Exemple d'une page avec un module fictif :
 ```
 [id de la page]
-    firstData              Première donnée du module fictif
-    secondData             Seconde donnée du module fictif
+    firstData              (type)    Première donnée du module fictif
+    secondData             (type)    Seconde donnée du module fictif
 ```
