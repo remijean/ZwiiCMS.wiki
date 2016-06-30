@@ -15,14 +15,15 @@
 * Les helpers
 * Le template
 
+### Tutoriels
+* [Créer un module](https://github.com/remijean/ZwiiCMS/wiki/Cr%C3%A9er-un-module)
+* [Installer ZwiiCMS chez Free.fr](https://github.com/remijean/ZwiiCMS/wiki/Installer-ZwiiCMS-chez-Free.fr)
+
 ### Modules
 * Le gestionnaire de news
 * Le générateur de formulaires
 * Le module de redirection
 * Le module de galerie photos
-
-### FAQ
-* [Installer ZwiiCMS chez Free.fr](https://github.com/remijean/ZwiiCMS/wiki/Installer-ZwiiCMS-chez-Free.fr)
 
 ### Divers
 * [Fonctionnement du cache](https://github.com/remijean/ZwiiCMS/wiki/Fonctionnement-du-cache)
