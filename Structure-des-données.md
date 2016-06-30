@@ -54,9 +54,6 @@ config
             background                  (string)    Image du fond
             header                      (string)    Image de la bannière
     title                               (string)    Titre du site
-
-
-title                   Titre du site
     
 ```
 
