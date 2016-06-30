@@ -16,7 +16,7 @@
 * Le template
 
 ### Tutoriels
-* [Créer un module](https://github.com/remijean/ZwiiCMS/wiki/Cr%C3%A9er-un-module)
+* [Créer mon module](https://github.com/remijean/ZwiiCMS/wiki/Cr%C3%A9er-mon-module)
 * [Installer ZwiiCMS chez Free.fr](https://github.com/remijean/ZwiiCMS/wiki/Installer-ZwiiCMS-chez-Free.fr)
 
 ### Modules
