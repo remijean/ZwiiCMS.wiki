@@ -57,10 +57,10 @@ config
     
 ```
 
-### Clé "pages"
+### Clé "page"
 Pour les pages je vais présenter la structure d'une page fictive, cette structure se répète pour chaque page.
 ```
-pages
+page
     [id de la page]
         blank               (bool)      Ouvre ou non la page fictive dans un nouvel onglet
         content             (string)    Contenu de la page fictive
