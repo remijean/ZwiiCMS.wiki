@@ -26,7 +26,7 @@ class redirectionMod extends common
 
 Le module ci-dessus affichera un simple texte mais il est fonctionnel !
 
-## 2. Enregistrer des données depuis un module
+## 2. Enregistrer des données depuis mon module
 
 Les données enregistrées depuis un module sont stockées dans la page à la quelle est rattachée le module, voici un exemple de code permettant d'enregistrer un texte depuis un champ texte pour ensuite l'afficher du côté public.
 
