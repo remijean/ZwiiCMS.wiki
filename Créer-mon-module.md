@@ -78,7 +78,7 @@ class monmoduleMod extends common
 }
 ```
 
-Je vous invite à copier/coller le code ci-dessus dans votre module et de le tester. Comme vous pouvez le voir au miracle le code fonctionne (heureusement), je vais vous expliquer étape par étape le pourquoi du comment !
+Je vous invite à copier/coller le code ci-dessus dans votre module et de le tester. Comme vous pouvez le voir le code fonctionne (heureusement), je vais vous expliquer étape par étape le pourquoi du comment !
 
 ```
 // Traitement du formulaire
