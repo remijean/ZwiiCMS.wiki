@@ -65,7 +65,6 @@ class monmoduleAdm extends common
 
 class monmoduleMod extends common
 {
-    /** Partie public de mon module qui s'affiche dans ma page */
     public function index()
     {
         // Contenu de la page
