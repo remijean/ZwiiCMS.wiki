@@ -22,4 +22,4 @@ class redirectionMod extends common
 
 Le module ci-dessus affichera un simple texte mais il est fonctionnel !
 
-**Pour aller plus loin je vous propose de lire le tutoriel [Créer mon module](https://github.com/remijean/ZwiiCMS/wiki/Cr%C3%A9er-un-module).**
+**Pour aller plus loin je vous propose de lire le tutoriel [Créer mon module](https://github.com/remijean/ZwiiCMS/wiki/Cr%C3%A9er-mon-module).**
