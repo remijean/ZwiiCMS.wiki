@@ -6,6 +6,7 @@
 ### Structure
 * [Structure des fichiers](https://github.com/remijean/ZwiiCMS/wiki/Structure-des-fichiers)
 * [Structure des données](https://github.com/remijean/ZwiiCMS/wiki/Structure-des-donn%C3%A9es)
+* Structure du cœur
 * Structure des modules
 
 ### Propriétés et méthodes
