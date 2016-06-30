@@ -20,15 +20,15 @@ Cette méthode permet d'accéder aux données contenues dans la propriété $dat
 
 * Récupérer toutes les pages du site : 
 
-`$this->getData('pages');`
+`$this->getData('page');`
 
 * Récupérer les données d'une page : 
 
-`$this->getData(['pages', 'id de la page']);`
+`$this->getData(['page', 'id de la page']);`
 
 * Récupérer le titre d'une page :
 
-`$this->getData(['pages', 'id de la page', 'title']);`
+`$this->getData(['page', 'id de la page', 'title']);`
 
 _Attention de bien utiliser un array si vous avez plusieurs clés, si vous comparez le premier et deuxième exemple vous verrez que le second utilise un array grâce aux "[]"._
 
@@ -46,7 +46,7 @@ Cette méthode permet d'insérer des données dans propriété $data.
 
 ```
 $this->setData([
-    'pages',
+    'page',
     'id de la page',
     [
         'title' => 'Titre de la page',
@@ -83,7 +83,7 @@ Cette méthode permet de supprimer des données de la propriété $data.
 
 * Supprimer une page : 
 
-`$this->removeData(['pages', 'id de la page']);`
+`$this->removeData(['page', 'id de la page']);`
 
 * Supprimer les données d'un module rattaché à une page :
 
