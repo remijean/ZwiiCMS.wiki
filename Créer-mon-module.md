@@ -80,23 +80,6 @@ class monmoduleMod extends common
 
 Je vous invite à copier/coller le code ci-dessus dans votre module et de le tester. Comme vous pouvez le voir le code fonctionne (heureusement), pour comprendre le pourquoi du comment je vais vous expliquer étape par étape le fonctionnement de ce code.
 
-```
-// Traitement du formulaire
-if($this->getPost('submit')) {
-    // Modifie le texte du module
-    $this->setData([$this->getUrl(0), 'text', $this->getPost('text', helper::STRING)]);
-    // Enregistre les données
-    $this->saveData();
-    // Notification de succès
-    $this->setNotification('Texte enregistré avec succès !');
-    // Redirige vers l'URL courante
-    helper::redirect($this->getUrl(null, false));
-}
-```
-
-La partie ci-dessus permet l'enregistrement des données après la validation du formulaire. `if($this->getPost('submit'))` vérifie la présence du formulaire dans la méthode POST, si il est bien là alors le code traite les données soumises.
-Si vous voulez plus d'informations à propos des données soumises en méthode POST rendez-vous sur la page Les données en POST (bientôt).
-
-Le reste du code est plutôt parlant, si vous ne le comprenez pas je vous invite à lire les pages [Gestion des données](https://github.com/remijean/ZwiiCMS/wiki/Gestion-des-donn%C3%A9es), Gestion des notifications (bientôt) et Les redirections (bientôt).
+En cours...
 
 ## 3. Créer plusieurs interfaces pour mon module
