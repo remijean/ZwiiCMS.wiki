@@ -13,6 +13,7 @@
 * Gestion des notifications
 * Les données en POST
 * Les helpers
+* Les redirections
 * Le template
 
 ### Tutoriels
