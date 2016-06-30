@@ -1,5 +1,3 @@
-Les modules dans ZwiiCMS s'appliquent aux pages pour leurs attribuer des fonctionnalités avancées.
-
 ## 1. La structure d'un module
 
 Un module est un ensemble de deux classes monmoduleAdm et monmoduleMod. La première classe correspond à la partie administration du module quand à la seconde elle correspond à la partie public.
