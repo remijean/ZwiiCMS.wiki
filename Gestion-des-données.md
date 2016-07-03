@@ -1,4 +1,4 @@
-## Les propriétés
+## La propriété
 
 ### $data _[array]_
 
