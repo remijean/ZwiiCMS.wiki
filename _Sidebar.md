@@ -1,3 +1,7 @@
+### FAQ
+* [ZwiiCMS chez Free.fr](https://github.com/remijean/ZwiiCMS/wiki/ZwiiCMS-chez-Free.fr)
+* [Notification "Impossible de soumettre le formulaire"](https://github.com/remijean/ZwiiCMS/wiki/ZwiiCMS-chez-Free.fr)
+
 ### Les bases
 * [Installation et configuration](https://github.com/remijean/ZwiiCMS/wiki/Installation-et-configuration)
 * [Personnaliser l'apparence](https://github.com/remijean/ZwiiCMS/wiki/Personnaliser-l'apparence)
@@ -18,7 +22,6 @@
 
 ### Tutoriels
 * [Créer mon module](https://github.com/remijean/ZwiiCMS/wiki/Cr%C3%A9er-mon-module)
-* [Installer ZwiiCMS chez Free.fr](https://github.com/remijean/ZwiiCMS/wiki/Installer-ZwiiCMS-chez-Free.fr)
 
 ### Modules
 * Le gestionnaire de news
