@@ -1,6 +1,6 @@
 ### FAQ
 * [ZwiiCMS chez Free.fr](https://github.com/remijean/ZwiiCMS/wiki/ZwiiCMS-chez-Free.fr)
-* [Notification "Impossible de soumettre le formulaire"](https://github.com/remijean/ZwiiCMS/wiki/ZwiiCMS-chez-Free.fr)
+* ["Impossible de soumettre le formulaire"](https://github.com/remijean/ZwiiCMS/wiki/ZwiiCMS-chez-Free.fr)
 
 ### Les bases
 * [Installation et configuration](https://github.com/remijean/ZwiiCMS/wiki/Installation-et-configuration)
