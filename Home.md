@@ -1,5 +1,3 @@
-## Bienvenue sur le wiki de ZwiiCMS !
+## Bienvenue sur le wiki de Zwii !
 
-Le wiki est en cours de construction, certaines pages sont donc vides ou incomplètes pour le moment.
-
-Si vous êtes membre de GitHub vous pouvez m'aider et participer à son développement autant que vous le désirez.
+Wiki en refonte pour la sortie de Zwii 8. Il reviendra bientôt !
