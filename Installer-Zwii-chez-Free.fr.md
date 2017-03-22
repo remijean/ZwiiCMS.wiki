@@ -7,13 +7,11 @@ Pour ce faire vous devez ajouter les lignes suivantes au fichier .htaccess de Zw
 </ifDefine>
 ```
 
-Dans le fichier core/core.php rechercher la méthode modRewriteCheck() et ajouter return false; en début de méthode :
+Dans le fichier core/core.php vous devez rechercher la méthode checkRewrite() et replacer son contenu par return false; :
 
 ```
-public static function modRewriteCheck()
-{
+public static function checkRewrite() {
 	return false;
-	[...]
 }
 ```
 
